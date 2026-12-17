@@ -2,7 +2,7 @@
 
 An offline-capable dashboard for **SSC previous-year questions (2019–2026)** with detailed solutions. Browse every question by subject, topic, sub-topic, exam, tier and year, see which questions repeat across papers, save the ones you want to revisit, and export any filtered set to PDF.
 
-**Live site:** https://ashish7836.github.io/ssc-pyq-dashboard/
+**Live site:** https://ashish7836.github.io/ssc-pyq-dashboard
 
 ---
 
